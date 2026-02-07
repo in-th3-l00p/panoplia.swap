@@ -1,0 +1,48 @@
+{
+  "name": "panoplia.swap",
+  "version": "0.1.0",
+  "description": "React hooks & widget wrapper for LiFi SDK v3 — token discovery, swaps, bridges, and DeFi zaps",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsup --watch"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "wagmi": ">=2",
+    "viem": ">=2",
+    "@tanstack/react-query": ">=5"
+  },
+  "dependencies": {
+    "@lifi/sdk": "^3",
+    "@lifi/widget": "^3",
+    "@lifi/wallet-management": "^3"
+  },
+  "devDependencies": {
+    "@tanstack/react-query": "^5",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "react": "^18",
+    "react-dom": "^18",
+    "tsup": "^8",
+    "typescript": "^5.5",
+    "viem": "^2",
+    "wagmi": "^2"
+  },
+  "license": "MIT"
+}
