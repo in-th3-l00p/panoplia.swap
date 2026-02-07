@@ -11,7 +11,7 @@ export type {
   QuoteRequest,
   RoutesRequest,
   RoutesResponse,
-  ContractCallQuoteRequest,
+  ContractCallsQuoteRequest,
   ConnectionsRequest,
   ConnectionsResponse,
   TokensRequest,
@@ -20,10 +20,12 @@ export type {
   ToolsResponse,
   ChainsRequest,
   ChainsResponse,
-  StatusRequest,
   GetStatusRequest,
   Execution,
-  RouteExecutionUpdate,
+  RouteExecutionData,
   Bridge,
   Exchange,
+  LiFiStep,
 } from '@lifi/sdk'
+
+export type { RouteExecutionUpdate } from '@lifi/widget'
