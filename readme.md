@@ -1,4 +1,4 @@
-# panoplia.swap
+# panoplia.defi
 
 React hooks and widget wrapper for LiFi SDK v3 — token discovery, swaps, bridges, and DeFi zaps for EVM wallet apps.
 
